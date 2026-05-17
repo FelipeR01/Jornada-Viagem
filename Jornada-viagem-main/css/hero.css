@@ -1,0 +1,76 @@
+/*Mobile*/
+.hero-img {
+    height: 400px;
+    width: 100%;
+    background-image: url(../img/Banner\ homepage.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hero h2 {
+    padding: 88px 24px 0;
+    margin: 0 auto;
+    font-weight: var(--text-weight);
+    font-size: 20px;
+    text-align: center;
+    line-height: 1.5;
+    /*Define a altura da linha de um texto */
+}
+
+/*tablet*/
+@media screen and (min-width: 768px) {
+    .hero-img {
+        height: 620px;
+        background-image: url(../img/Banner\ tablet.jpg);
+        background-repeat: no-repeat;
+    }
+
+    .hero h2 {
+        padding: 88px 24px 0;
+        font-size: 32px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .hero-img {
+        height: 620px;
+        background-image: url(../img/Banner\ desktop.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .hero h2 {
+        padding: 88px 60px 0;
+        font-size: 32px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .hero-img {
+        height: 620px;
+        background-image: url(../img/Banner\ desktop.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .hero h2 {
+        padding: 88px 150px 0;
+        font-size: 32px;
+
+    }
+}
+
+@media screen and (min-width: 1921px) {
+    .hero-img {
+        height: 620px;
+        background-image: url(../img/Banner\ desktop.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .hero h2 {
+        padding: 88px 210px 0;
+        font-size: 32px;
+
+    }
+}

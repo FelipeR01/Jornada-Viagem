@@ -1,0 +1,161 @@
+.destinations {
+    width: 312px;
+    margin: 0 auto;
+}
+
+.destination-items {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.section-title h4 {
+    font-size: 28px;
+    font-weight: var(--title-weight);
+    text-align: center;
+    margin: 0;
+}
+
+.destinations header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.destinations .item-tokyo .img-item {
+    width: 100%;
+    height: 368px;
+}
+
+.destinations .item-osaka .img-item {
+    width: 312px;
+    height: 360px;
+}
+
+.destinations .item-tokyo .img-item {
+    background: url(../img/Japão.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.destinations .item-osaka .img-item {
+    background: url(../img/Osaka.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.destination-items h4 {
+    font-size: 24px;
+    font-weight: var(--title-weight);
+    margin: 24px 0 24px 0;
+}
+
+.destination-items p {
+    font-size: 20px;
+    font-weight: var(--text-weight);
+    margin: 24px 0 24px 0;
+    color: var(--text-primary-color);
+    line-height: 33px;
+}
+
+.button-destination {
+    display: inline-block;
+    width: 312px;
+    height: 64px;
+    color: var(--text-secundary-color);
+    background-color: var(--secundary-color);
+    font-weight: var(--title-weight);
+    border-radius: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 64px;
+    text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+    .destinations {
+        width: 648px;
+    }
+
+    .destinations .item-tokyo .img-item {
+        background: url(../img/Tokyo-tablet.jpg);
+        background-size: cover;
+        width: 648px;
+        height: 452px;
+    }
+
+    .destinations .item-osaka .img-item {
+        background: url(../img/Osaka-tablet.jpg);
+        background-size: cover;
+        width: 648px;
+        height: 452px;
+    }
+
+    .destination-items h4 {
+        font-size: 28px;
+    }
+
+    .destination-items p {
+        font-size: 24px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .destinations {
+        width: 900px;
+        margin: 0 auto;
+    }
+
+    .destination-items {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 24px;
+    }
+
+    .destinations .item-tokyo .img-item {
+        background: url(../img/Tokyo-desktop.jpg);
+        background-size: cover;
+        width: 440px;
+        height: 360px;
+    }
+
+    .destinations .item-osaka .img-item {
+        background: url(../img/Osaka-desktop.jpg);
+        background-size: cover;
+        width: 440px;
+        height: 360px;
+    }
+
+    .button-destination {
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .destinations {
+        width: 1200px;
+        margin: 0 auto;
+    }
+
+    .destinations .item-tokyo .img-item {
+        background: url(../img/Tokyo-desktop.jpg);
+        background-size: cover;
+        width: 640px;
+        height: 510px;
+    }
+
+    .destinations .item-osaka .img-item {
+        background: url(../img/Osaka-desktop.jpg);
+        background-size: cover;
+        width: 640px;
+        height: 510px;
+    }
+
+    .button-destination{
+        width: 280px;
+    }
+}

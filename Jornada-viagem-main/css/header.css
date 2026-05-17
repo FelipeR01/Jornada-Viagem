@@ -1,0 +1,112 @@
+/*Celular*/
+header {
+    background-color: #000000;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 37px 48px;
+    position: relative;
+}
+
+.logo {
+    display: inline-block;
+    width: 68px;
+    height: 64px;
+}
+
+.img-mobile {
+    display: block;
+}
+
+.img-desktop {
+    display: none;
+}
+
+/* Esconde o nav por padrao */
+nav {
+    display: none;
+}
+
+/* Mostra o nav quando o checkbox estiver marcado */
+input[type="checkbox"]:checked~.navegacao-menu nav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #000000;
+    padding: 25px;
+}
+
+.blog {
+    padding: 0;
+}
+
+.list-links {
+    list-style: none;
+    font-weight: var(--menu-text-weight);
+}
+
+.list-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px;
+    display: block;
+    font-weight: var(--menu-text-weight);
+    font-size: 23px;
+
+}
+
+
+/*Tablete*/
+@media screen and (min-width: 768px) {
+    .navegacao-menu {
+        margin-top: 0;
+        width: 490px;
+    }
+
+    .navegacao-menu label {
+        display: none;
+    }
+
+    .navegacao-menu nav {
+        display: block;
+
+    }
+
+    .list-links {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+}
+/*Desktop*/
+@media screen and (min-width: 1024px) {
+
+    header{
+        padding: 38px 120px;
+    }
+    .img-desktop {
+        display: block;
+        width: 260px;
+        height: 64px;
+    }
+
+    .img-mobile {
+        display: none;
+    }
+}
+
+.navegacao-menu a:hover{
+    color: var(--primary-color);
+}
+
+@media screen and (min-width: 1920px){
+
+    header{
+        padding: 38px 160px;
+    }
+}
+
